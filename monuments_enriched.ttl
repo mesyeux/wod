@@ -1,0 +1,1998 @@
+
+_:genid-494f67e942414ad19682896443e93d6a20932-node1 a <http://www.w3.org/2002/07/owl#Class> .
+
+_:genid-494f67e942414ad19682896443e93d6a20932-node4 a <http://www.w3.org/2002/07/owl#Restriction> .
+
+_:node1 a <http://www.w3.org/2002/07/owl#Class> .
+
+_:node4 a <http://www.w3.org/2002/07/owl#Restriction> .
+
+<http://www.semanticweb.org/wod/monuments> a <http://www.w3.org/2002/07/owl#Ontology> .
+
+<http://www.semanticweb.org/wod/monuments/04019> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04023> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04039> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04042> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04045> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04046> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04066> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04070> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04086> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04088> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04096> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04111> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04112> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04139> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04157> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04158> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04160> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04174> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04189> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04192> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04193> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04198> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04203> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04204> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04206> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/04209> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/05006> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/05023> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/05027> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/05038> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/05046> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/05061> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/05063> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/05065> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/05079> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/05082> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/05093> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/05107> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/05119> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/05129> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/05145> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/05151> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/05161> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/05183> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06004> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06029> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06030> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06035> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06041> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06048> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06050> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06059> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06068> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06069> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06075> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06077> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06081> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06083> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06085> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06088> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06094> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06114> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06128> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06132> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06150> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06152> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/06157> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08008> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08015> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08035> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08038> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08053> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08055> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08061> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08082> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08085> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08105> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08114> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08115> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08123> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08190> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08205> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08226> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08264> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08304> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08311> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08352> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08370> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08371> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08373> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08377> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08394> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08407> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08409> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08420> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08435> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/08485> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10018> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10030> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10033> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10034> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10063> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10082> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10094> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10097> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10102> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10115> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10120> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10121> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10123> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10142> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10148> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10149> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10166> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10172> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10190> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10213> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10221> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10223> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10228> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10248> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10261> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10268> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10279> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10293> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10305> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10317> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10330> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10331> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10346> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10367> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10370> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10372> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10384> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10387> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10395> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10396> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10406> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/10427> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/13001> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/13004> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/13027> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/13034> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/13046> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/13048> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/13050> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/13055> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/13056> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/13058> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/13068> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/13074> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/13080> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/13082> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/13093> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/13103> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/13115> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/14008> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/14030> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/14036> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/14043> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/14068> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/14070> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/14077> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/14113> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/14118> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/14527> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50004> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50005> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50024> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50029> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50031> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50077> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50099> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50110> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50129> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50147> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50184> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50190> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50209> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50218> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50222> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50267> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50277> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50297> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50353> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50359> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50381> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50386> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50391> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50412> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50416> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50429> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50435> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50458> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50496> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50502> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50520> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50537> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50541> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50556> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50565> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50571> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50615> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50629> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/50639> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51007> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51012> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51014> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51028> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51046> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51058> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51064> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51086> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51097> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51108> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51117> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51136> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51142> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51174> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51176> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51184> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51212> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51213> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51296> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51300> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51321> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51327> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51348> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51349> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51374> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51430> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51454> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51471> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51517> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51518> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51521> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51525> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51528> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51556> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51563> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51569> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51570> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51583> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51586> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51609> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51614> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51647> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/51649> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52001> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52023> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52040> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52060> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52064> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52067> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52069> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52070> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52075> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52088> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52105> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52113> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52114> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52121> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52134> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52135> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52140> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52165> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52242> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52250> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52258> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52265> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52269> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52293> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52313> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52332> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52350> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52372> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52377> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52383> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52394> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52398> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52407> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52415> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52432> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52439> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52447> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52448> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52452> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52456> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52468> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52470> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52504> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52509> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52516> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52519> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52529> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52534> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52535> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52545> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/52549> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61001> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61006> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61049> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61050> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61091> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61110> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61114> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61127> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61135> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61145> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61150> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61164> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61214> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61242> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61247> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61249> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61255> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61258> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61285> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61324> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61345> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61372> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61373> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61379> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61392> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61405> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61420> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61435> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61471> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61500> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/61504> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/83011> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/83023> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/83026> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/83027> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/83035> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/83043> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/83044> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/83046> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/83050> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/83061> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/83066> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/83069> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85014> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85051> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85116> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85162> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85166> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85178> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85182> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85189> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85191> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85194> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85209> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85215> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85216> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85220> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85223> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85227> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85277> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85282> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85288> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85290> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85304> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/85306> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/93001> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/93006> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/93029> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/93033> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/93048> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/93050> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/93055> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/93066> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/93072> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/94016> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/94019> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/94021> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/94037> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/94052> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/94068> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/94071> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95026> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95039> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95052> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95060> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95127> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95134> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95150> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95154> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95157> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95169> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95170> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95177> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95197> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95203> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95205> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95212> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95254> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95277> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95280> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95287> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95288> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95295> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95298> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95308> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95316> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95348> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95353> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95355> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95392> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95459> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95462> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95476> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95504> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95510> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95523> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95527> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95566> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95584> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95610> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95612> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95658> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95675> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95678> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/95690> a <http://www.semanticweb.org/wod/monuments/City> .
+
+<http://www.semanticweb.org/wod/monuments/Architect> a <http://www.w3.org/2002/07/owl#Class> .
+
+<http://www.semanticweb.org/wod/monuments/City> a <http://www.w3.org/2002/07/owl#Class> .
+
+<http://www.semanticweb.org/wod/monuments/Classified> a <http://www.semanticweb.org/wod/monuments/ClassifiedStatus>,
+    <http://www.w3.org/2002/07/owl#NamedIndividual> .
+
+<http://www.semanticweb.org/wod/monuments/ClassifiedStatus> a <http://www.w3.org/2002/07/owl#Class> .
+
+<http://www.semanticweb.org/wod/monuments/HiddenGem> a <http://www.w3.org/2002/07/owl#Class> .
+
+<http://www.semanticweb.org/wod/monuments/Inscribed> a <http://www.semanticweb.org/wod/monuments/InscribedStatus>,
+    <http://www.w3.org/2002/07/owl#NamedIndividual> .
+
+<http://www.semanticweb.org/wod/monuments/InscribedStatus> a <http://www.w3.org/2002/07/owl#Class> .
+
+<http://www.semanticweb.org/wod/monuments/Monument> a <http://www.w3.org/2002/07/owl#Class> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078021> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078033> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078035> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078043> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078048> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078050> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078061> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078074> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078081> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078083> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078087> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078094> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078095> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078097> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078098> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078109> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078111> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078112> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078118> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078121> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078130> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078143> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078146> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078148> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078149> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078152> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078157> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078165> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078170> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078172> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078177> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078183> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078194> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078199> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078200> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078211> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078212> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078221> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078237> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078238> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078244> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078249> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078250> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078258> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078261> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078262> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078263> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078265> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078270> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078275> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078293> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078294> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078299> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078323> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078324> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078325> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078330> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078331> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078337> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078338> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078340> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078342> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078347> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078350> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078352> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078361> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078368> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078370> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078373> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078376> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078385> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078386> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078391> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078398> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078400> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078410> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078415> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078417> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078421> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078422> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078428> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078442> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078448> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078449> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078453> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078459> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078469> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078473> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078474> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078483> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078493> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078494> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078495> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078496> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078508> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078516> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078518> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078524> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078527> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078529> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078542> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078565> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078569> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078571> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078572> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078576> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078587> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078592> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078593> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078600> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078603> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078617> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078628> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078633> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078636> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078638> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078644> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078650> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078651> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078655> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078662> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078665> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078675> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078676> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078679> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078691> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078692> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078722> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078723> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078732> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078733> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078739> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078740> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078762> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078773> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078777> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078780> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078784> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078787> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078809> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078816> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078817> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078821> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078822> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078835> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078847> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078849> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078850> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078851> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078853> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078866> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078870> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078873> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078874> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078876> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078879> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078886> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078890> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078907> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078914> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078923> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078924> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078928> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078929> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078931> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078942> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078948> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078949> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078956> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078962> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078963> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078964> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078966> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078968> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078976> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078980> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078994> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00078998> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079003> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079009> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079024> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079025> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079026> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079033> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079034> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079036> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079040> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079067> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079068> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079078> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079080> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079086> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079089> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079102> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079104> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079109> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079123> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079124> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079128> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079139> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079148> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079159> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079160> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079171> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079176> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079181> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079186> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079188> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079192> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079196> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079206> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079207> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079216> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079218> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079222> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079230> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079233> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079235> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079241> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079249> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079250> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079255> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079259> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079263> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079265> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079275> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079277> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079278> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079287> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079288> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079293> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079294> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079296> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079855> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079864> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079865> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079877> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079903> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079909> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079925> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079927> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079929> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079932> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079935> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079938> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079939> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079940> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079944> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079951> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079957> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079958> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079962> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079988> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00079994> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080000> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080005> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080014> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080018> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080023> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080025> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080027> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080030> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080032> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080035> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080039> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080044> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080047> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080052> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080053> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080060> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080071> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080075> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080078> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080079> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080080> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080081> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080085> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080086> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080092> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080097> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080103> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080104> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080111> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080112> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080113> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080123> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080146> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080152> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080154> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080156> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080177> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080180> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080182> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080186> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080197> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080206> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080212> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080215> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080229> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080231> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080234> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080240> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080241> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080353> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080355> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080356> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080360> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080363> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080365> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080366> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080377> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080379> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080392> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080394> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080395> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080399> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080407> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080416> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080421> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080422> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080425> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080426> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080429> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080440> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080447> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080449> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080460> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080461> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080467> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080470> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080474> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080479> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080480> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080482> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080487> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080494> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080514> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080515> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080518> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080527> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080528> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080535> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080545> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080548> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080549> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080559> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080566> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080568> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080569> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080572> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080576> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080585> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080587> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080588> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080595> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080597> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080601> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080605> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080606> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080611> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080612> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080621> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080622> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080641> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080654> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080659> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080696> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080697> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080699> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080701> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080704> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080705> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080714> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080715> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080720> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080726> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080739> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080750> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080758> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080759> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080764> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080765> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080771> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080774> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080777> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080799> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080808> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080816> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080830> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080846> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080852> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080891> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080902> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080917> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080969> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00080980> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081001> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081026> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081183> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081238> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081245> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081246> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081307> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081332> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081349> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081359> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081380> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081382> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081397> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081409> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081413> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081429> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081461> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081493> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081500> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081501> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081504> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081535> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081559> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081563> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081564> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081572> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081580> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081581> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081585> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081590> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081606> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081630> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081642> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00081651> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110189> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110193> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110198> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110201> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110211> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110213> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110215> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110222> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110231> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110232> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110233> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110236> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110248> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110265> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110272> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110276> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110280> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110286> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110291> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110297> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110301> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110302> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110303> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110314> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110318> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110319> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110324> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110331> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110341> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110353> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110359> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110365> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110367> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110373> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110375> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110377> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110381> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110387> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110399> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110404> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110411> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110419> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110425> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110438> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110441> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110476> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110480> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110485> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110486> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110491> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110495> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110522> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110527> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110529> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110532> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110547> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110550> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110556> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110560> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110565> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110580> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110583> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110592> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110595> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110605> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110609> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110628> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110631> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110639> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110642> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110646> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110654> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110671> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110683> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110698> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110701> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110707> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110717> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110725> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110727> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110746> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110749> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110769> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110777> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110779> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110784> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110788> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110794> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110796> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110804> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110841> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110844> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110845> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110849> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110851> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110856> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110884> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110899> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110910> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110911> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110914> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110930> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110933> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110951> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110964> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110967> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00110986> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00111002> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00111010> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00111024> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00111030> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00111038> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00111089> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00111091> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00111096> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00111099> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00111122> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00111123> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00111130> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00111134> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00111146> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00111148> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/PA00111183> a <http://www.semanticweb.org/wod/monuments/Monument> .
+
+<http://www.semanticweb.org/wod/monuments/ProtectionStatus> a <http://www.w3.org/2002/07/owl#Class> .
+
+<http://www.semanticweb.org/wod/monuments/hasArchitect> a <http://www.w3.org/2002/07/owl#ObjectProperty> .
+
+<http://www.semanticweb.org/wod/monuments/hasConstructionCentury> a <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+
+<http://www.semanticweb.org/wod/monuments/hasCoordinates> a <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+
+<http://www.semanticweb.org/wod/monuments/hasInseeCode> a <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+
+<http://www.semanticweb.org/wod/monuments/hasRef> a <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+
+<http://www.semanticweb.org/wod/monuments/hasStatus> a <http://www.w3.org/2002/07/owl#ObjectProperty> .
+
+<http://www.semanticweb.org/wod/monuments/isLocatedIn> a <http://www.w3.org/2002/07/owl#ObjectProperty> .
