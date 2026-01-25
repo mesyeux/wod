@@ -8,7 +8,9 @@
 
 This project addresses the challenge of **Sustainable Tourism** in France by identifying "Hidden Gems" - monuments with high architectural value that are currently isolated from the national rail network. By integrating local government data with global knowledge via **Wikidata**, we provide an analysis tool that highlights where last-mile transport infrastructure is most needed.
 
-The Problem: France has thousands of monuments, but tourism is concentrated in a few "over-touristed" spots (eg. Mont Saint-Michel). This damages the environment and ignores thousands of other heritage sites that have a lack of visitors.
+### The Problem:
+
+France has thousands of monuments, but tourism is concentrated in a few "over-touristed" spots (eg. Mont Saint-Michel). This damages the environment and ignores thousands of other heritage sites that have a lack of visitors.
 
 ### Research Question:
 
@@ -58,20 +60,13 @@ Which 'Classified Historical Monuments' have the highest potential for 'Sustaina
 Install the required dependencies and run the application using the following commands:
 
 ```bash
-# for mac
-# Create virtual env
+# FOR MAC
 python3 -m venv myenv
-
-# Activate virtual env
 source myenv/bin/activate
-
-# Install libraries
 pip install -r requirements.txt
-
-# Run the app
 python3 -m streamlit run app.py
 
-# for windows
+# FOR WINDOWS
 python -m venv myenv
 myenv\Scripts\activate
 pip install requirements.txt
