@@ -1,0 +1,367 @@
+# SPARQL CONSTRUCT queries
+'''
+Query 0: The Linking Validator (Link Testing)
+
+Description: This query acts as the "Test Drive" for our enrichment strategy. 
+Before permanently modifying the local Knowledge Graph, we use a CONSTRUCT query to generate a temporary RDF graph that verifies the alignment between our local INSEE Codes and Wikidata`s P374 property.
+
+Verification: Confirms that owl:sameAs links are correctly targeting the intended French communes in Wikidata.
+Validation: Tests the OPTIONAL pattern for railway stations to ensure that cities without stations still receive an owl:sameAs link without failing the entire query.
+Graph Preview: Allows us to inspect the resulting triples (?city owl:sameAs ?wdCity) to ensure they follow the ontology`s structure before executing the final INSERT enrichment.
+'''
+
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX mon: <http://www.semanticweb.org/wod/monuments/>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+CONSTRUCT {
+    ?city owl:sameAs ?wdCity .
+    ?city mon:hasStationLabel ?stationLabel .
+}
+WHERE {
+    ?city a mon:City ;
+          mon:hasInseeCode ?inseeCode .
+    
+    SERVICE <https://query.wikidata.org/sparql> {
+        ?wdCity wdt:P374 ?inseeCode .
+        
+        OPTIONAL {
+            ?station wdt:P131 ?wdCity ; 
+                     wdt:P31/wdt:P279* wd:Q55488 ;
+                     rdfs:label ?stationLabel .
+            FILTER(LANG(?stationLabel) = "fr")
+        }
+    }
+}
+LIMIT 50
+
+# SPARQL insert queries
+'''
+Query 1: The "Grand Slam" Enrichment (Linking & Stations)
+This query fulfills the requirement to link your local cities to Wikidata using owl:sameAs and adds the train station data locally.
+'''
+
+PREFIX mon: <http://www.semanticweb.org/wod/monuments/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+
+INSERT {
+    # This writes the labels, links, and stations into your GraphDB
+    ?localCity rdfs:label ?cityName .
+    ?localCity mon:hasNearestStation ?stationLabel .
+    ?localCity owl:sameAs ?wdCity .
+}
+WHERE {
+    ?localCity a mon:City .
+    ?localCity mon:hasInseeCode ?insee .
+    
+    SERVICE <https://query.wikidata.org/sparql> {
+        ?wdCity wdt:P374 ?insee . 
+        ?wdCity rdfs:label ?cityName .
+        
+        # Find train stations in those cities
+        ?station wdt:P131 ?wdCity ; 
+                 wdt:P31/wdt:P279* <http://www.wikidata.org/entity/Q55488> ;
+                 rdfs:label ?stationLabel .
+        
+        FILTER(LANG(?cityName) = "fr")
+        FILTER(LANG(?stationLabel) = "fr")
+    }
+}
+
+'''
+Query 2: The Geographical Enrichment (For the Web App)
+You need this to get the coordinates and images so your 20,000 points actually show up on a map in the next step.
+'''
+
+PREFIX mon: <http://www.semanticweb.org/wod/monuments/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+
+INSERT {
+    ?localCity mon:latitude ?lat ;
+               mon:longitude ?lon ;
+               mon:image ?img .
+}
+WHERE {
+    ?localCity a mon:City ;
+               mon:hasInseeCode ?insee .
+    SERVICE <https://query.wikidata.org/sparql> {
+        ?wdCity wdt:P374 ?insee ;
+                wdt:P625 ?coords .
+        OPTIONAL { ?wdCity wdt:P18 ?img . }
+        BIND(STRBEFORE(STRAFTER(STR(?coords), "Point("), " ") AS ?lon)
+        BIND(STRBEFORE(STRAFTER(STR(?coords), " "), ")") AS ?lat)
+    }
+}
+
+'''
+Query 3: The Research Answer (Sustainable Access)
+This is the query that proves your thesis. It finds monuments that are both Hidden Gems (High Value) and have Sustainable Access (Train Stations).
+'''
+
+PREFIX mon: <http://www.semanticweb.org/wod/monuments/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?monumentTitle ?cityName (GROUP_CONCAT(DISTINCT ?station; separator=", ") AS ?allStations)
+WHERE {
+    # 1. High Value (Hidden Gems)
+    ?m a <http://www.semanticweb.org/wod/monuments/HiddenGem> ;
+       mon:hasTitle ?monumentTitle ;
+       mon:isLocatedIn ?city .
+    
+    # 2. Sustainable Access
+    ?city rdfs:label ?cityName .
+    ?city mon:hasNearestStation ?station .
+}
+GROUP BY ?monumentTitle ?cityName
+ORDER BY ?cityName
+
+
+'''
+Query 4: The Gap Analysis
+This query identifies the "opportunity areas"—cities with many monuments but zero train access.
+'''
+PREFIX mon: <http://www.semanticweb.org/wod/monuments/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?cityName ?insee ?monumentCount
+WHERE {
+  {
+    # Step A: Find the Top 10 Gap Cities locally
+    SELECT ?city ?insee (COUNT(?m) AS ?monumentCount)
+    WHERE {
+        ?m a mon:Monument ;
+           mon:isLocatedIn ?city .
+        ?city mon:hasInseeCode ?insee .
+        FILTER NOT EXISTS { ?city mon:hasNearestStation ?s }
+    }
+    GROUP BY ?city ?insee
+    ORDER BY DESC(?monumentCount)
+    LIMIT 10
+  }
+  
+  # Step B: Get the names for ONLY those 10 cities live
+  SERVICE <https://query.wikidata.org/sparql> {
+      ?wdCity wdt:P374 ?insee ;
+              rdfs:label ?cityName .
+      FILTER(LANG(?cityName) = "fr")
+  }
+}
+
+'''
+Query 5
+Filtering out popular places but no train access 
+'''
+PREFIX mon: <http://www.semanticweb.org/wod/monuments/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+# --- ADDED THESE PREFIXES ---
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX bd: <http://www.bigdata.com/rdf#>
+
+SELECT ?cityName ?insee ?monumentCount ?popularityScore
+WHERE {
+  {
+    # Step A: Find the Top 20 Gap Cities locally (those without stations)
+    SELECT ?city ?insee (COUNT(?m) AS ?monumentCount)
+    WHERE {
+        ?m a mon:Monument ;
+           mon:isLocatedIn ?city .
+        ?city mon:hasInseeCode ?insee .
+        FILTER NOT EXISTS { ?city mon:hasNearestStation ?s }
+    }
+    GROUP BY ?city ?insee
+    ORDER BY DESC(?monumentCount)
+    LIMIT 20
+  }
+  
+  # Step B: Filter out the "Super Famous" places live on Wikidata
+  SERVICE <https://query.wikidata.org/sparql> {
+      ?wdCity wdt:P374 ?insee ;
+              rdfs:label ?cityName .
+      
+      # We fetch the number of Wikipedia links (sitelinks)
+      ?wdCity wikibase:sitelinks ?popularityScore .
+      
+      # FILTER: Keep only places with fewer than 90 Wikipedia pages
+      FILTER(?popularityScore < 90) 
+      
+      FILTER(LANG(?cityName) = "fr")
+  }
+}
+ORDER BY DESC(?monumentCount)
+LIMIT 100
+
+
+'''
+To answer: 
+Check that all relevant entities are linked to a corresponding entity
+in Wikidata. If some are not, analyze why (different names, missing data, ambiguities,
+etc.) and adjust your linking queries accordingly.
+
+The Finding: 57% of your monuments (about 26k) are located in "Transport Deserts."
+
+The Analysis: Since Wikidata has no station data for these communes, these monuments are effectively "Sustainably Isolated."
+
+The Business Insight: This is exactly why your project is useful! You have identified the specific areas where the French government 
+needs to add "Last-Mile" transport (like bike paths or electric shuttles) to make heritage tourism green.
+
+The prompt asks you to "adjust your linking queries accordingly." Since you cant manually build 26,000 train stations, your "adjustment" is a Logic Adjustment.
+
+In your project files, you should document that you adjusted your strategy from:
+
+Attempt A: Link every single monument to a station (Result: 57% failure).
+
+Attempt B: Focus only on the "Sustainably Accessible" subset (the 20k) for the web app, while identifying the 18 Priority Towns from 
+the "Gap" list as a separate strategic recommendation.
+'''
+
+
+PREFIX mon: <http://www.semanticweb.org/wod/monuments/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?insee ?cityName ?reason
+WHERE {
+  {
+    # 1. Grab a few cities from your 'Gap' (no station linked)
+    SELECT ?city ?insee 
+    WHERE {
+      ?city a mon:City ;
+            mon:hasInseeCode ?insee .
+      FILTER NOT EXISTS { ?city mon:hasNearestStation ?s }
+    }
+    LIMIT 100
+  }
+  
+  # 2. Check Wikidata live for the 'Reason'
+  SERVICE <https://query.wikidata.org/sparql> {
+    ?wdCity wdt:P374 ?insee ;
+            rdfs:label ?cityName .
+    FILTER(LANG(?cityName) = "fr")
+    
+    BIND(IF(NOT EXISTS { ?station wdt:P131 ?wdCity ; wdt:P31/wdt:P279* <http://www.wikidata.org/entity/Q55488> }, 
+         "No Station in Wikidata for this City", "Other Data Conflict") AS ?reason)
+  }
+}
+
+'''
+Question 4 
+Query 1: The "Success" Metric (Macro Analysis)
+This answers: How much of French heritage is currently reachable sustainably?
+
+The Query: The one that counts 20k vs 46k.
+
+Interpretation: "43% of classified monuments are linked to the rail network. This suggests that while the backbone of sustainable tourism exists, more than half of French heritage remains carbon-heavy to visit."
+
+Query 2: The "Hidden Gem" Identifier (Qualitative Analysis)
+This answers: Where are the high-value sites that people actually want to visit?
+
+The Query: The one using GROUP_CONCAT to show monuments, their cities, and all nearby stations.
+
+Interpretation: "By enriching our graph, we can now provide tourists with a Sustainable Itinerary that lists not just the monument, but the specific regional stations (e.g., Gare de lEst, Magenta) needed to reach them."
+
+Query 3: The Strategic Gap (The 18 Priorities)
+This answers: Where should we invest next?
+
+The Query: Your filtered Gap Analysis (Sitelinks < 90, No Station, Top Monument Count).
+
+Interpretation: We isolated 18 clusters of high-density heritage that are currently trapped. These are the true Hidden Gems. Improving transport to these 18 specific communes would have the highest ROI for sustainable tourism."
+'''
+'''
+Query 1: The Sustainability Score (Macro Analysis)
+This query calculates the "Big Picture." It tells you exactly how much of the heritage dataset is currently reachable by train versus the total.
+'''
+
+PREFIX mon: <http://www.semanticweb.org/wod/monuments/>
+
+SELECT ?metric ?count
+WHERE {
+  {
+    # 1. Total Monuments in your graph
+    SELECT (COUNT(?m) AS ?count) ("Total Monuments" AS ?metric)
+    WHERE { ?m a mon:Monument . }
+  }
+  UNION
+  {
+    # 2. Total with Sustainable Access (Linked to a station)
+    SELECT (COUNT(DISTINCT ?m) AS ?count) ("Sustainably Accessible" AS ?metric)
+    WHERE { 
+      ?m mon:isLocatedIn ?city .
+      ?city mon:hasNearestStation ?station .
+    }
+  }
+}
+'''
+This query demonstrates the value of your Wikidata enrichment. It lists monuments that are "Hidden Gems" and shows the tourist exactly which stations to use to get there.
+'''
+PREFIX mon: <http://www.semanticweb.org/wod/monuments/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?monumentTitle ?cityName (GROUP_CONCAT(DISTINCT ?station; separator=", ") AS ?stationList)
+WHERE {
+    # 1. Use the HiddenGem class created by your reasoning rules
+    ?m a <http://www.semanticweb.org/wod/monuments/HiddenGem> ;
+       mon:hasTitle ?monumentTitle ;
+       mon:isLocatedIn ?city .
+    
+    # 2. Pull the enriched labels and stations
+    ?city rdfs:label ?cityName .
+    ?city mon:hasNearestStation ?station .
+}
+GROUP BY ?monumentTitle ?cityName
+ORDER BY ?cityName
+LIMIT 50
+
+'''
+This is your "Data Science" query. It applies your popularity filter (sitelinks < 90) to find the high-value areas that have many monuments but zero stations.
+'''
+PREFIX mon: <http://www.semanticweb.org/wod/monuments/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+# --- ADDED THESE PREFIXES ---
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX bd: <http://www.bigdata.com/rdf#>
+
+SELECT ?cityName ?insee ?monumentCount ?popularityScore
+WHERE {
+  {
+    # Step A: Find the Top 20 Gap Cities locally (those without stations)
+    SELECT ?city ?insee (COUNT(?m) AS ?monumentCount)
+    WHERE {
+        ?m a mon:Monument ;
+           mon:isLocatedIn ?city .
+        ?city mon:hasInseeCode ?insee .
+        FILTER NOT EXISTS { ?city mon:hasNearestStation ?s }
+    }
+    GROUP BY ?city ?insee
+    ORDER BY DESC(?monumentCount)
+    LIMIT 20
+  }
+  
+  # Step B: Filter out the "Super Famous" places live on Wikidata
+  SERVICE <https://query.wikidata.org/sparql> {
+      ?wdCity wdt:P374 ?insee ;
+              rdfs:label ?cityName .
+      
+      # We fetch the number of Wikipedia links (sitelinks)
+      ?wdCity wikibase:sitelinks ?popularityScore .
+      
+      # FILTER: Keep only places with fewer than 90 Wikipedia pages
+      FILTER(?popularityScore < 90) 
+      
+      FILTER(LANG(?cityName) = "fr")
+  }
+}
+ORDER BY DESC(?monumentCount)
+LIMIT 100
+
+'''
+To add geospatial info (distance from station to monument)
+'''
+
+
