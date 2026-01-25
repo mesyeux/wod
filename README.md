@@ -32,7 +32,7 @@ This project addresses the challenge of **Sustainable Tourism** in France by ide
 
 ### 1. GraphDB Setup
 
-1.  Create a new repository named **`WoD-Monument`**.
+1.  Create a new repository named **`WoD-Monument`** and set the Ruleset to **`OWL2-RL (Optimized)`**
 2.  Import `monuments_ontology.ttl` and `monuments_enriched.ttl` into the **default graph**.
 3.  Ensure the GraphDB server is running locally at: `http://localhost:7200`.
 
@@ -41,9 +41,23 @@ This project addresses the challenge of **Sustainable Tourism** in France by ide
 Install the required dependencies and run the application using the following commands:
 
 ```bash
+# for mac
+# Create virtual env
+python3 -m venv myenv
+
+# Activate virtual env
+source myenv/bin/activate
+
 # Install libraries
 pip install -r requirements.txt
 
 # Run the app
 python3 -m streamlit run app.py
+
+
+# for windows
+python -m venv myenv
+myenv\Scripts\activate
+pip install requirements.txt
+streamlit run app.py
 ```
